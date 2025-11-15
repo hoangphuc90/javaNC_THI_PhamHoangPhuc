@@ -7,5 +7,28 @@
         <session-timeout>
             30
         </session-timeout>
-    </session-config>   
+    </session-config>
+    
+    <welcome-file-list>
+        <welcome-file>trang-chu</welcome-file>
+    </welcome-file-list>
+    
+    <servlet>
+        <servlet-name>HomeServlet</servlet-name>
+        <servlet-class>controller.HomeServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HomeServlet</servlet-name>
+        <url-pattern>/trang-chu</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ProductServlet</servlet-name>
+        <servlet-class>controller.ProductServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProductServlet</servlet-name>
+        <url-pattern>/san-pham</url-pattern>
+    </servlet-mapping>
+   
 </web-app>
